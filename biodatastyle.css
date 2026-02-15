@@ -1,0 +1,44 @@
+.bio-container {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-color: #F4F1EA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bio-card-simple {
+    background-color: #FFFFFF;
+    width: 450px;
+    padding: 40px;
+    border: 2px solid #B8966A;
+}
+
+.bio-header {
+    font-family: 'Times New Roman', serif;
+    color: #0F172A;
+    border-bottom: 2px solid #B8966A;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.bio-row {
+    margin-bottom: 20px;
+    font-family: 'Georgia', serif;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #F1E4C3;
+    padding-bottom: 8px;
+}
+
+.bio-label {
+    font-weight: bold;
+    color: #0F172A;
+}
+
+.bio-value {
+    color: #B8966A;
+    font-weight: bold;
+}

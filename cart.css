@@ -1,0 +1,77 @@
+.cart-container {
+    padding: 60px 0px;
+    background-color: #F4F1EA;
+    text-align: center;
+}
+
+.cart-title {
+    font-family: 'Times New Roman', serif;
+    font-size: 36px;
+    color: #0F172A;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.cart-table {
+    width: 70%;
+    margin: 0 auto;
+    border-spacing: 0px;
+    background-color: #FFFFFF;
+    border: 2px solid #B8966A;
+}
+
+.cart-table th {
+    background-color: #0F172A;
+    color: #B8966A;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #B8966A;
+}
+
+.cart-table td {
+    padding: 15px;
+    text-align: left;
+    color: #0F172A;
+    border-bottom: 1px solid #B8966A;
+}
+
+.total-label {
+    
+    font-weight: bold;
+    background-color: #FFFFFF;
+}
+
+.total-price {
+    font-weight: bold;
+    color: #1B3022;
+    background-color: #FFFFFF;
+}
+
+.cart-actions {
+    margin-top: 30px;
+}
+
+.continue-btn, .checkout-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.continue-btn {
+    border: 2px solid #0F172A;
+    color: #0F172A;
+}
+
+.checkout-btn {
+    background-color: #B8966A;
+    color: #0F172A;
+    border: 2px solid #B8966A;
+}
+
+.checkout-btn:hover {
+    background-color: #0F172A;
+    color: #B8966A;
+    border: 2px solid #0F172A;
+}

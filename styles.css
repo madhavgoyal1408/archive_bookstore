@@ -1,0 +1,153 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body { 
+    font-family: 'Georgia', serif;
+    background-color: #0F172A;
+}
+
+.heading {
+    display: flex;
+    height: 150px;
+    background-color: #0F172A; 
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-bottom: 5px solid #B8966A; 
+}
+
+.logo_heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 55px;
+}
+
+.title_heading {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 80px; 
+    letter-spacing: 4px;
+    color: #F1E4C3;
+}
+
+
+.user {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.user a {
+    display: block;
+    color: #F1E4C3;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 16px;
+    border: 2px solid #B8966A;
+    border-radius: 4px;
+    text-align: center;
+    min-width: 110px;
+    text-decoration: none;
+}
+
+.user a:hover {
+    background-color: #B8966A;
+    color: #0F172A;
+}
+
+.navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: #1E293B; 
+}
+
+.nav {
+    text-align: center;
+    font-size: 18px;
+    border-left: 1px solid #334155;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 45px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #B8966A;
+    font-family: Helvetica, Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.nav a:hover {
+    color: #FFFFFF;
+}
+
+.welcome-container {
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 120px;
+    border-bottom: 5px solid #B8966A;
+}
+
+.welcome-title {
+    font-family: 'Times New Roman', serif;
+    font-size: 80px;
+    color: #B8966A;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.welcome-message {
+    font-family: 'Georgia', serif;
+    font-size: 20px;
+    color: #F1E4C3;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+    line-height: 1.8;
+}
+
+.welcome-message p {
+    margin-bottom: 25px;
+}
+
+.welcome-btn {
+    display: inline-block;
+    background-color: #B8966A;
+    color: #0F172A;
+    padding: 18px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    letter-spacing: 2px;
+    border: 2px solid #B8966A;
+}
+
+.welcome-btn:hover {
+    background-color: transparent;
+    color: #F1E4C3;
+    border: 2px solid #F1E4C3;
+}
+@media (max-width: 1500px) {
+    .title {
+      font-size: 30px;
+    }
+}
